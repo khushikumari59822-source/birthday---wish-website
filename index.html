@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday</title>
+<style>
+body{font-family:Arial;background:#ffe6f2;text-align:center;padding:20px}
+.box{background:white;padding:25px;border-radius:20px}
+h1{color:#d63384;font-size:35px}
+.cake{font-size:80px}
+button{background:#d63384;color:white;padding:12px 25px;border:none;border-radius:10px;font-size:18px}
+#msg{color:#d63384;font-size:20px}
+</style>
+</head>
+<body>
+<div class="box">
+<div class="cake">🎂</div>
+<h1>Happy Birthday!</h1>
+<p>🎈 🎉 🎈 🎉 🎈</p>
+<p>Aaj tumhara special din hai!</p>
+<button onclick="wish()">Click Karo 🎁</button>
+<p id="msg"></p>
+</div>
+<script>
+function wish(){
+document.getElementById('msg').innerText='🎉 Janamdin Mubarak Ho! Hamesha khush raho! 🎉';
+}
+</script>
+</body>
+</html>
